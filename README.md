@@ -1,28 +1,17 @@
-<div align="center">
-
-# SlimEmbeddedMinify
+<h1 align="center">
+  <a href="https://ydah.github.io/slim-embedded-minify/"><img src="docs/gem.svg" width="80" alt=""></a><br>
+  slim-embedded-minify
+</h1>
 
 <p align="center">
   <a href="https://rubygems.org/gems/slim-embedded-minify"><img src="https://img.shields.io/gem/v/slim-embedded-minify?style=flat-square&amp;label=gem&amp;color=319e8c&amp;logo=rubygems&amp;logoColor=white" alt="RubyGems version"></a>
-  <a href="https://rubygems.org/gems/slim-embedded-minify"><img src="https://img.shields.io/gem/dt/slim-embedded-minify?style=flat-square&amp;label=downloads&amp;color=4d69af" alt="Total RubyGems downloads"></a>
   <a href="slim-embedded-minify.gemspec"><img src="https://img.shields.io/badge/Ruby-2.7%2B-cc342d?style=flat-square&amp;logo=ruby&amp;logoColor=white" alt="Ruby &gt;= 2.7.0"></a>
   <a href="https://github.com/ydah/slim-embedded-minify/actions/workflows/minitest.yml"><img src="https://img.shields.io/github/actions/workflow/status/ydah/slim-embedded-minify/minitest.yml?style=flat-square&amp;branch=main&amp;label=CI" alt="CI status"></a>
-  <a href="LICENSE.txt"><img src="https://img.shields.io/badge/license-MIT-356aa0?style=flat-square" alt="MIT license"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/ydah/slim-embedded-minify/actions/workflows/codeql.yml"><img src="https://img.shields.io/github/actions/workflow/status/ydah/slim-embedded-minify/codeql.yml?style=flat-square&amp;branch=main&amp;label=CodeQL" alt="CodeQL status"></a>
-  <a href="https://github.com/ydah/slim-embedded-minify/actions/workflows/zizmor.yml"><img src="https://img.shields.io/github/actions/workflow/status/ydah/slim-embedded-minify/zizmor.yml?style=flat-square&amp;branch=main&amp;label=zizmor" alt="zizmor status"></a>
-  <a href="CHANGELOG.md"><img src="https://img.shields.io/badge/changelog-history-626b80?style=flat-square" alt="Changelog"></a>
-  <a href="https://github.com/ydah/slim-embedded-minify/issues"><img src="https://img.shields.io/github/issues/ydah/slim-embedded-minify?style=flat-square&amp;label=issues" alt="Open issues"></a>
-  <a href="https://www.rubydoc.info/gems/slim-embedded-minify"><img src="https://img.shields.io/badge/%F0%9F%93%9ARubyDoc-documentation-informational.svg" alt="RubyDoc"></a>
+  <a href="https://ydah.github.io/slim-embedded-minify/">Website</a> · <a href="https://ydah.github.io/slim-embedded-minify/reference/">Reference Guide</a> · <a href="#installation">Installation</a> · <a href="#usage">Usage</a>
 </p>
-
-<p align="center">
-  <a href="#installation">Installation</a> · <a href="#usage">Usage</a> · <a href="#contributing">Contributing</a> · <a href="#license">License</a>
-</p>
-
-</div>
 
 A slim file to minify embedded code.
 

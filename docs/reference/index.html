@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Reference Guide | slim-embedded-minify</title>
+  <meta name="description" content="A slim file to minify embedded code.">
+  <link rel="icon" href="../gem.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header>
+  <nav aria-label="Project">
+    <a class="brand" href="../"><img src="../gem.svg" width="36" height="36" alt="">slim-embedded-minify</a>
+    <a href="https://github.com/ydah/slim-embedded-minify">GitHub <span aria-hidden="true">↗</span></a>
+  </nav>
+</header>
+<main class="manual">
+  <aside><details open><summary>On this page</summary>
+<a href="#usage">Usage</a>
+<a href="#supported-embedded-engines">Supported Embedded Engines</a>
+<a class="sub" href="#supported-embedded-engines-1">Note on Compile-time Engines</a>
+</details></aside>
+  <article>
+    <h1>Reference Guide</h1>
+    <p>Examples and options from the <a href="https://github.com/ydah/slim-embedded-minify#readme">slim-embedded-minify README on main</a>. Check the <a href="https://rubygems.org/gems/slim-embedded-minify">published version</a> for release availability.</p>
+<h2 id="usage">Usage</h2>
+<p>All you have to do is add this gem to your Gemfile.
+No additional configuration or changes to your code are required.</p>
+<pre><code class="language-ruby"># Gemfile
+gem 'slim'
+gem 'slim-embedded-minify'
+</code></pre>
+<h2 id="supported-embedded-engines">Supported Embedded Engines</h2>
+<p>This gem supports minification for the following Slim embedded engines:</p>
+<table>
+<thead>
+<tr>
+<th>Engine</th>
+<th>Comment Removal</th>
+<th>Blank Line Removal</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>css:</code></td>
+<td><code>/* */</code></td>
+<td>✓</td>
+</tr>
+<tr>
+<td><code>javascript:</code></td>
+<td><code>//</code>, <code>/* */</code></td>
+<td>✓</td>
+</tr>
+<tr>
+<td><code>scss:</code></td>
+<td><code>/* */</code> (after compilation)</td>
+<td>✓</td>
+</tr>
+<tr>
+<td><code>sass:</code></td>
+<td><code>/* */</code> (after compilation)</td>
+<td>✓</td>
+</tr>
+<tr>
+<td><code>less:</code></td>
+<td><code>/* */</code> (after compilation)</td>
+<td>✓</td>
+</tr>
+<tr>
+<td><code>coffee:</code></td>
+<td><code>//</code>, <code>/* */</code> (after compilation)</td>
+<td>✓</td>
+</tr>
+</tbody>
+</table>
+<h3 id="supported-embedded-engines-1">Note on Compile-time Engines</h3>
+<p>For <code>scss:</code>, <code>sass:</code>, <code>less:</code>, and <code>coffee:</code> engines, the minification is applied
+to the compiled output (CSS or JavaScript), not the source code. This means:</p>
+<ul>
+<li>SCSS/Sass/Less single-line comments (<code>//</code>) are already removed during compilation</li>
+<li>Only CSS-style comments (<code>/* */</code>) remain and are removed by this gem</li>
+<li>CoffeeScript comments become JavaScript comments after compilation and are then removed</li>
+</ul>
+<p>These engines require their respective compiler gems to be installed; if a compiler is
+missing, Slim will raise an error when compiling the embedded code.</p>
+  </article>
+</main>
+<footer>
+  <a href="https://rubygems.org/gems/slim-embedded-minify">RubyGems</a>
+  <a href="https://github.com/ydah/slim-embedded-minify#readme">README</a>
+  <a href="https://github.com/ydah/slim-embedded-minify/issues">Issues</a>
+</footer>
+</body>
+</html>
