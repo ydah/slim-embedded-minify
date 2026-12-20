@@ -127,6 +127,8 @@ This gem supports minification for the following Slim embedded engines:
 
 ### Note on Compile-time Engines
 
+The `less:` engine is available when the installed Slim release registers it.
+
 For `scss:`, `sass:`, `less:`, and `coffee:` engines, the minification is applied
 to the compiled output (CSS or JavaScript), not the source code. This means:
 

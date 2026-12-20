@@ -10,6 +10,11 @@ class LessTest < TestSlim
         @color: blue;
         body { color: @color; }
     SLIM
+    unless Slim::Embedded.engines.key?(:less)
+      assert_raises(Slim::Parser::SyntaxError) { render(source) }
+      return
+    end
+
     if less_available?
       result = render(source)
       refute_match(%r{/\*.*comment.*\*/}, result)
